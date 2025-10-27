@@ -1,0 +1,42 @@
+.nav_laptop_parent {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    padding: 0rem 3rem;
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    font-weight: 300;
+}
+
+.nav_laptop_logo {
+   height: 4rem;
+}
+
+.nav_laptop_nav-links {
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+}
+
+.nav_laptop_nav-links li {
+    display: block;
+    line-height: 1;
+}
+
+.nav_laptop_nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav_laptop_nav-links a:hover {
+    color: #F08080;
+}
+
+.nav_laptop_nav-links .active {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    color: #F08080;
+}
+

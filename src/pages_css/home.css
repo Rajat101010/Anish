@@ -1,0 +1,19 @@
+.br_for_laprop {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .br_for_laprop {
+        display: none;
+    }
+}
+
+.br_for_mobile {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .br_for_mobile {
+        display: block;
+    }
+}

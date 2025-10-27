@@ -1,0 +1,75 @@
+.footer_mobile_grand_parent {
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+.footer_mobile_parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 8px;
+}
+
+.footer_mobile_div1,
+.footer_mobile_div2,
+.footer_mobile_div3,
+.footer_mobile_div4,
+.footer_mobile_div5{
+    color: white;
+    text-align: center;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+}
+
+.footer_mobile_font1{
+    font-size: 1.5rem;
+}
+
+.footer_mobile_font2{
+    font-size: 0.6rem;
+}
+
+.footer_mobile_icon_title{
+    margin-top: -0.8rem;
+}
+
+.footer_mobile_div1 a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer_mobile_div2 a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer_mobile_div3 a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer_mobile_div4 a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer_mobile_div5 a{
+    text-decoration: none;
+    color: white;
+}
+
+
+        
+    
+
+
+
+
+        

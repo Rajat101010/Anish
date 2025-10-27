@@ -1,0 +1,17 @@
+.top_text_parent {
+    justify-content: center;
+    text-align: center;
+}
+
+.top_text_font1 {
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .top_text_font1 {
+        font-size: 1.8rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}

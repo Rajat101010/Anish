@@ -1,0 +1,133 @@
+.why_choose_parent {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.why_choose_div1 {
+    grid-column: span 4 / span 4;
+    grid-column-start: 2;
+}
+
+.why_choose_div2 {
+    grid-column: span 2 / span 2;
+    grid-row-start: 2;
+}
+
+.why_choose_div3 {
+    grid-column: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+
+.why_choose_div4 {
+    grid-column: span 2 / span 2;
+    grid-column-start: 5;
+    grid-row-start: 2;
+}
+
+@media (max-width: 768px) {
+    .why_choose_parent {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .why_choose_div2,
+    .why_choose_div3,
+    .why_choose_div4 {
+        display: none;
+    }
+
+    .why_choose_parent.open .why_choose_div2,
+    .why_choose_parent.open .why_choose_div3,
+    .why_choose_parent.open .why_choose_div4 {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+.why_choose_font1 {
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.why_choose_font2 {
+    font-size: 1.4rem;
+}
+
+.why_choose_font3 {
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.why_choose_font4 {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .why_choose_font1 {
+        font-size: 2rem;
+        font-weight: 500;
+    }
+
+    .why_choose_font2 {
+        font-size: 1rem;
+    }
+
+    .why_choose_font3 {
+        font-size: 1.4rem;
+        font-weight: 400;
+    }
+
+    .why_choose_font4 {
+        font-size: 1rem;
+    }
+}
+
+
+.why_choose_for_laptop {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .why_choose_for_laptop {
+        display: none;
+    }
+}
+
+.why_choose_for_mobile {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .why_choose_for_mobile {
+        display: block;
+    }
+
+    .arrow_blink {
+        display: block;
+    }
+}
+
+.why_choose_for_mobile .arrow_blink {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    50%,
+    100% {
+        opacity: 1;
+    }
+
+    25%,
+    75% {
+        opacity: 0;
+    }
+}

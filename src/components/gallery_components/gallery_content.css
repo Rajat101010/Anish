@@ -1,0 +1,82 @@
+.gallery_content {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 8px;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.gallery_content div {
+    width: auto;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+.overlay_text {
+    height: 16rem;
+}
+
+
+@media (max-width: 768px) {
+    .overlay_text {
+        height: 9rem;
+    }
+}
+
+
+.gallery_content div:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .gallery_content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Overlay and Centered Box */
+.overlay {
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(8px);
+    /* adds blur to the background */
+    background: rgba(255, 255, 255, 0);
+    /* transparent layer */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.center-box {
+    max-width: 25%;
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .center-box {
+        max-width: 80%;
+    }
+}
+
+/* Optional animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
