@@ -26,7 +26,7 @@ function MyServices() {
                         </div>
                         <div className="my_services_for_laptop_div5">
                             <font className='why_choose_font2'>
-                                Kids Haircut | <b>£ 14.00</b>
+                                Kids Haircut | <b>£ 18.00</b>
                             </font>
                         </div>
                         <div className="my_services_for_laptop_div6">
@@ -70,7 +70,7 @@ function MyServices() {
                         </div>
                         <div class="my_services_for_mobile_div5">
                             <font className='why_choose_font2'>
-                                Kids Haircut | <b>£ 14.00</b>
+                                Kids Haircut | <b>£ 18.00</b>
                             </font>
                         </div>
                         <div class="my_services_for_mobile_div6">
